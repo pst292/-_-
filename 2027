@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Adi ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #160713, #45152e, #210b20);
+  color: white;
+  font-family: 'Georgia', serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  color: #ff8bb9;
+  animation: float 7s linear infinite;
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+@keyframes float {
+  0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+  20% { opacity: 0.8; }
+  100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+.container {
+  width: 90%;
+  max-width: 480px;
+  min-height: 440px;
+  padding: 35px 25px;
+  border: 1px solid rgba(255, 170, 200, 0.35);
+  border-radius: 25px;
+  background: rgba(30, 8, 25, 0.82);
+  box-shadow: 0 0 35px rgba(255, 80, 150, 0.2);
+  text-align: center;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.page {
+  display: none;
+  animation: appear 0.8s ease;
+}
+
+.page.active {
+  display: block;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h1 {
+  color: #ff9fc4;
+  font-size: 32px;
+  margin-bottom: 22px;
+  text-shadow: 0 0 15px #ff4f99;
+}
+
+h2 {
+  color: #ffb6d2;
+  margin-bottom: 22px;
+  font-size: 25px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #ffe5ef;
+  margin-bottom: 20px;
+}
+
+.emoji {
+  font-size: 40px;
+  margin-bottom: 18px;
+}
+
+button {
+  background: linear-gradient(135deg, #ff76aa, #c42c72);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 13px 28px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 8px;
+  box-shadow: 0 0 15px rgba(255, 90, 160, 0.4);
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 25px #ff76aa;
+}
+
+.buttons {
+  margin-top: 18px;
+}
+
+.footer {
+  margin-top: 25px;
+  color: #ff9fc4;
+  font-size: 13px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- PAGE 1 -->
+  <section class="page active">
+    <div class="emoji">🎆❤️</div>
+    <h1>Happy New Year, Adi!</h1>
+    <h2>2027 ✨</h2>
+
+    <p>
+      Hope this year brings you lots of
+      happiness and success!!
+    </p>
+
+    <p>
+      May your smile never fade, your dreams
+      come true, and every day bring
+      something beautiful into your life.
+      Stay happy and keep shining. 💗
+    </p>
+
+    <div class="buttons">
+      <button onclick="nextPage()">Open Your Surprise ❤️</button>
+    </div>
+  </section>
+
+
+  <!-- PAGE 2 -->
+  <section class="page">
+    <div class="emoji">🥹💗</div>
+    <h1>A New Beginning</h1>
+
+    <p>
+      I hope he varsh khup special asel...
+      ✨
+    </p>
+
+    <p>
+      Gelele varsh jast khas nahi gele,
+      pan I genuinely wish aapan ya year
+      madhe ek navin suruvat karu.
+    </p>
+
+    <p>
+      Sadhya khup complications ahet,
+      but still I hope aapan doghe ekmekansobat
+      rahu, ekmekanna samjun gheu ani
+      thodafaar change houn sagla better karu. ❤️
+    </p>
+
+    <div class="buttons">
+      <button onclick="prevPage()">← Back</button>
+      <button onclick="nextPage()">Next →</button>
+    </div>
+  </section>
+
+
+  <!-- PAGE 3 -->
+  <section class="page">
+    <div class="emoji">🫶🏻</div>
+    <h1>A Little Trust</h1>
+
+    <p>
+      Adi, I know time nasto...
+    </p>
+
+    <p>
+      Aani tu je kahi kartoy, te majhya
+      care madhech ani aaplya better future
+      sathi kartoy, he mala mahitiye.
+    </p>
+
+    <p>
+      Mala mahitiye tu sagla nit karshil.
+      I believe in you, and most importantly,
+      I trust you. ❤️
+    </p>
+
+    <h2>I Trust You Always ✨</h2>
+
+    <div class="buttons">
+      <button onclick="prevPage()">← Back</button>
+      <button onclick="nextPage()">Next →</button>
+    </div>
+  </section>
+
+
+  <!-- PAGE 4 -->
+  <section class="page">
+    <div class="emoji">🌷❤️</div>
+    <h1>Take Care, Adi</h1>
+
+    <p>
+      Swathachi kalji ghe, okay?
+    </p>
+
+    <p>
+      Don't forget to take care of yourself
+      while chasing your dreams. ❤️
+    </p>
+
+    <p>
+      And all the very, very best for your
+      journey this year!
+      I hope you achieve everything you've
+      been working for.
+    </p>
+
+    <h2>You've Got This! ✨</h2>
+
+    <div class="buttons">
+      <button onclick="prevPage()">← Back</button>
+      <button onclick="nextPage()">Next →</button>
+    </div>
+  </section>
+
+
+  <!-- PAGE 5 -->
+  <section class="page">
+    <div class="emoji">💗🥹</div>
+    <h1>And Lastly...</h1>
+
+    <h2 style="font-size:30px; margin-top:25px;">
+      Love uhh<br>
+      khupp jasttt! ❤️
+    </h2>
+
+    <p style="margin-top:25px;">
+      Stay happy, Adi.
+      Always keep smiling. ✨
+    </p>
+
+    <p>
+      You're a special person. ♡
+    </p>
+
+    <div class="buttons">
+      <button onclick="prevPage()">← Back</button>
+      <button onclick="restart()">Read Again 💕</button>
+    </div>
+  </section>
+
+  <div class="footer">
+    Made with lots of love ❤️ | For Adi
+  </div>
+
+</div>
+
+
+<script>
+let currentPage = 0;
+
+const pages = document.querySelectorAll(".page");
+
+function showPage(index) {
+  pages.forEach(page => page.classList.remove("active"));
+  pages[index].classList.add("active");
+  currentPage = index;
+}
+
+function nextPage() {
+  if (currentPage < pages.length - 1) {
+    showPage(currentPage + 1);
+  }
+}
+
+function prevPage() {
+  if (currentPage > 0) {
+    showPage(currentPage - 1);
+  }
+}
+
+function restart() {
+  showPage(0);
+}
+
+// Floating hearts animation
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = Math.random() > 0.5 ? "♥" : "♡";
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (15 + Math.random() * 25) + "px";
+  heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 10000);
+}
+
+setInterval(createHeart, 450);
+</script>
+
+</body>
+</html>
